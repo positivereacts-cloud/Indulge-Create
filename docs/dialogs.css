@@ -1,0 +1,54 @@
+/* Mobile menu and gallery pop-ups, using the browser's own <dialog>. */
+html:has(dialog[open]) {
+  overflow: hidden;
+}
+dialog {
+  color: var(--foreground);
+}
+dialog::backdrop {
+  background: rgb(0 0 0 / 0.8);
+  animation: fade 0.2s;
+}
+dialog.mobile-panel {
+  position: fixed;
+  inset: 0 0 0 auto;
+  margin: 0;
+  height: 100%;
+  max-height: none;
+  border: 0;
+  border-left: 1px solid var(--border);
+}
+dialog.mobile-panel[open] {
+  animation: slide-in 0.5s ease-in-out;
+}
+dialog.gallery-dialog {
+  position: fixed;
+  inset: 0;
+  margin: auto;
+  height: fit-content;
+}
+dialog.gallery-dialog[open] {
+  display: grid;
+  animation: zoom-in 0.2s;
+}
+@media (width >= 640px) {
+  dialog.mobile-panel {
+    max-width: 24rem;
+  }
+}
+@keyframes fade {
+  from {
+    opacity: 0;
+  }
+}
+@keyframes slide-in {
+  from {
+    transform: translateX(100%);
+  }
+}
+@keyframes zoom-in {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+}
