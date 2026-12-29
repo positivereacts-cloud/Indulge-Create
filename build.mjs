@@ -27,6 +27,7 @@ const nav = [
   ["Agency", "/agency", "01"],
   ["Events", "/events", "02"],
   ["Community", "/community", "03"],
+  ["Insights", "/insights", "04"],
 ];
 
 const esc = (s) =>
@@ -76,7 +77,7 @@ const workGrid = (items, { arrows = true } = {}) =>
         `<a href="/project/${p.slug}" class="work-card" data-reveal aria-label="View ${esc(p.title)}">` +
         `<div class="work-image${p.frame ? " logo" : ""}"><img src="${p.image}" alt="${esc(p.alt)}" width="${p.width}" height="${p.height}" loading="lazy">` +
         `<span class="work-number">${String(i + 1).padStart(2, "0")}</span>${arrows ? `<span class="work-open">${arrow(24)}</span>` : ""}</div>` +
-        `<div class="work-caption"><span class="work-studio${studios[p.studio].own ? " own" : ""}">BY ${esc(p.studio)}</span><span class="section-kicker">${esc(p.category || p.industry)}</span><h3>${esc(p.title)}</h3><p>${esc(p.description)}</p></div></a>`,
+        `<div class="work-caption"><span class="section-kicker">${esc(p.category || p.industry)}</span><span class="section-kicker work-by">BY ${esc(p.studio)}</span><h3>${esc(p.title)}</h3><p>${esc(p.description)}</p></div></a>`,
     )
     .join("")}</div>`;
 
@@ -123,10 +124,9 @@ const header = (path) => `<header class="site-header">
 <nav aria-label="Mobile navigation"><a href="/">Home</a><a href="/projects">Projects ${arrow(24)}</a>${nav
   .map(([name, href, n]) => `<a href="${href}"><span>${n}</span>${name}${arrow(24)}</a>`)
   .join("")}</nav>
-<a href="/insights" class="text-link menu-insights">Insights ${arrow(20)}</a>
 <a href="mailto:${EMAIL}" class="text-link">Let’s create together ${arrow(20)}</a></dialog>`;
 
-const footer = `<footer class="site-footer"><a class="footer-brand" href="/">INDULGE <span>+</span> CREATE</a><p>Independent minds. Shared experiences.</p>
+const footer = `<footer class="site-footer"><a class="footer-brand" href="/">INDULGE <span>+</span> CREATE</a><p>Indulge in life. Create from the experience.</p>
 <div><a href="/insights">INSIGHTS ${arrow(14)}</a><a href="/projects">ALL PROJECTS ${arrow(14)}</a><span>© 2026 I+C</span><a href="#top" aria-label="Back to top">BACK TO TOP ${icon("arrow-up", { size: 14 })}</a></div></footer>`;
 
 function projectPage(p) {

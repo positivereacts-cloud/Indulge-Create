@@ -4709,8 +4709,9 @@ h2 span {
 .work-studio.own {
   background: var(--primary);
 }
-.work-caption .work-studio + .section-kicker {
-  margin-top: 12px;
+.work-caption .work-by {
+  color: var(--muted-foreground);
+  margin-top: 8px;
   display: block;
 }
 .project-meta {
@@ -4854,9 +4855,6 @@ h2 span {
 }
 .post-body figure img {
   height: auto;
-}
-.mobile-panel .menu-insights {
-  margin-right: 24px;
 }
 @media (width <= 700px) {
   .post-body p {
