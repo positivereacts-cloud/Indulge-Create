@@ -1,0 +1,17 @@
+[
+  {
+    "title": "Media production",
+    "detail": "Video, photography, and digital content to support your brand’s marketing. From everyday content to a full campaign, we turn your message into media that connects with the people you want to reach. It’s shaped by your goals and the interests you share.",
+    "tags": "VIDEO / PHOTOGRAPHY / DIGITAL CONTENT"
+  },
+  {
+    "title": "Events + experiences",
+    "detail": "Brand events, pop-ups, activations, and interactive experiences that bring your message to life. We find the cultural crossovers that make sense for your brand and turn shared interests into reasons to gather, participate, and come back. Together, these experiences build community.",
+    "tags": "EVENTS / ACTIVATIONS / INTERACTIVE EXPERIENCES"
+  },
+  {
+    "title": "Branded merchandise",
+    "detail": "Merchandise of all kinds, from concept to design to production. We help you choose pieces that fit your brand and the people you want to reach, then design them and see them through production. Every step is planned so your merch spend hits right and provides a return.",
+    "tags": "CONCEPT / DESIGN / PRODUCTION"
+  }
+]
