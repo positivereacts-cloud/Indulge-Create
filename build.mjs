@@ -120,7 +120,7 @@ const header = (path) => `<header class="site-header">
 <button class="mobile-menu" type="button" aria-label="Open navigation" aria-haspopup="dialog" data-open="mobile-panel">${icon("menu", { size: 26 })}</button>
 </header>
 <dialog id="mobile-panel" class="mobile-panel bg-background shadow-lg" aria-labelledby="menu-title">${closeButton}
-<h2 id="menu-title" class="text-lg font-semibold text-foreground menu-title">Indulge + Create</h2><p class="text-sm text-muted-foreground">Culture. Creativity. Connection.</p>
+<h2 id="menu-title" class="menu-title"><img src="/images/indulge-create-logo.png" alt="Indulge + Create" width="751" height="59"></h2>
 <nav aria-label="Mobile navigation"><a href="/">Home</a><a href="/projects">Projects ${arrow(24)}</a>${nav
   .map(([name, href, n]) => `<a href="${href}"><span>${n}</span>${name}${arrow(24)}</a>`)
   .join("")}</nav>

@@ -3733,9 +3733,10 @@ h2 span {
 .mobile-panel nav a svg {
   margin-left: auto;
 }
-.menu-title {
-  font-family: var(--font-mono);
-  font-size: 18px;
+.menu-title img {
+  width: 240px;
+  max-width: 85%;
+  height: auto;
 }
 .page-hero {
   padding: 75px 4.1% 65px;
