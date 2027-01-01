@@ -17,6 +17,7 @@ GitHub Pages serves the `docs/` folder on `main` as is. After any change, run `n
 | Site address | `src/data/site.json` |
 | Order of the projects | `src/data/project-order.json` |
 | Studio names and links used in credits | `src/data/studios.json` |
+| Photo pile on the homepage (images in `docs/images/meet/`) | `src/data/meet-photos.json` |
 | The services in the accordion | `src/data/services.json` |
 | Images | `docs/images/` |
 | Header, footer, contact block, project page layout | `build.mjs` |

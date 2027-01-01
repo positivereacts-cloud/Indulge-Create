@@ -1,0 +1,110 @@
+[
+  {
+    "name": "z3",
+    "caption": "Top down in a yellow BMW Z3",
+    "alt": "Two people arriving in a yellow BMW Z3, parked between Porsches",
+    "width": 1200,
+    "height": 800,
+    "thumbWidth": 144,
+    "thumbHeight": 96
+  },
+  {
+    "name": "latte",
+    "caption": "First latte of the morning",
+    "alt": "A latte held up at sunrise, with people and cars behind it",
+    "width": 900,
+    "height": 1200,
+    "thumbWidth": 72,
+    "thumbHeight": 96
+  },
+  {
+    "name": "kaiser",
+    "caption": "Teal Kaiser, all chrome up front",
+    "alt": "Front of a teal Kaiser sedan with chrome bumpers",
+    "width": 1200,
+    "height": 800,
+    "thumbWidth": 144,
+    "thumbHeight": 96
+  },
+  {
+    "name": "hoods-up",
+    "caption": "Hoods up, questions welcome",
+    "alt": "White BMW and two Volkswagens lined up with their hoods open",
+    "width": 1080,
+    "height": 720,
+    "thumbWidth": 144,
+    "thumbHeight": 96
+  },
+  {
+    "name": "gallardo",
+    "caption": "Lamborghini Gallardo in the alley",
+    "alt": "Front corner of a dark gray Lamborghini Gallardo in an alley",
+    "width": 800,
+    "height": 1200,
+    "thumbWidth": 64,
+    "thumbHeight": 96
+  },
+  {
+    "name": "volvo",
+    "caption": "Coffee on the trunk of a Volvo 240",
+    "alt": "People talking beside a white Volvo 240 with a coffee cup on its trunk",
+    "width": 900,
+    "height": 1200,
+    "thumbWidth": 72,
+    "thumbHeight": 96
+  },
+  {
+    "name": "180sx",
+    "caption": "Pink Nissan 180SX rolling in",
+    "alt": "Pink Nissan 180SX driving into the meet",
+    "width": 1200,
+    "height": 800,
+    "thumbWidth": 144,
+    "thumbHeight": 96
+  },
+  {
+    "name": "vr6",
+    "caption": "VR6 with bright blue plug wires",
+    "alt": "Volkswagen VR6 engine with bright blue spark plug wires",
+    "width": 1200,
+    "height": 800,
+    "thumbWidth": 144,
+    "thumbHeight": 96
+  },
+  {
+    "name": "impala",
+    "caption": "Impala under heavy clouds",
+    "alt": "Green Chevrolet Impala parked under a cloudy sky and a palm tree",
+    "width": 900,
+    "height": 1200,
+    "thumbWidth": 72,
+    "thumbHeight": 96
+  },
+  {
+    "name": "alfa",
+    "caption": "Alfa Romeo 4C in the sun",
+    "alt": "White Alfa Romeo 4C parked in front of a hedge",
+    "width": 1080,
+    "height": 720,
+    "thumbWidth": 144,
+    "thumbHeight": 96
+  },
+  {
+    "name": "e36",
+    "caption": "BMW E36 by the Jbird tent",
+    "alt": "Silver BMW E36 parked beside the Jbird Coffee tent",
+    "width": 960,
+    "height": 1200,
+    "thumbWidth": 77,
+    "thumbHeight": 96
+  },
+  {
+    "name": "lineup",
+    "caption": "Humvee, Corvette, and friends",
+    "alt": "Humvee, Corvette, two Nissans and an Impala lined up under a palm tree",
+    "width": 1200,
+    "height": 800,
+    "thumbWidth": 144,
+    "thumbHeight": 96
+  }
+]
