@@ -20,6 +20,7 @@ for (const slug of order) if (!allProjects.some((p) => p.slug === slug)) throw n
 const rank = (p) => (order.includes(p.slug) ? order.indexOf(p.slug) : order.length);
 const projects = allProjects.sort((a, b) => rank(a) - rank(b));
 const services = JSON.parse(readFileSync(src("data", "services.json"), "utf8"));
+const meetPhotos = JSON.parse(readFileSync(src("data", "meet-photos.json"), "utf8"));
 const studios = JSON.parse(readFileSync(src("data", "studios.json"), "utf8"));
 for (const p of projects) if (!studios[p.studio]) throw new Error(`${p.slug}: unknown studio "${p.studio}"`);
 const redirects = JSON.parse(readFileSync(src("data", "redirects.json"), "utf8"));
@@ -59,6 +60,7 @@ const ICONS = {
   "arrow-up-right": '<path d="M7 7h10v10"/><path d="M7 17 17 7"/>',
   "arrow-down": '<path d="M12 5v14"/><path d="m19 12-7 7-7-7"/>',
   "arrow-up": '<path d="m5 12 7-7 7 7"/><path d="M12 19V5"/>',
+  "arrow-right": '<path d="M5 12h14"/><path d="m12 5 7 7-7 7"/>',
   "arrow-left": '<path d="m12 19-7-7 7-7"/><path d="M19 12H5"/>',
   plus: '<path d="M5 12h14"/><path d="M12 5v14"/>',
   menu: '<path d="M4 5h16"/><path d="M4 12h16"/><path d="M4 19h16"/>',
@@ -90,6 +92,23 @@ const insightsGrid = (items) =>
     )
     .join("")}</div>`;
 
+// The pile of event photos on the homepage. app.js makes it flick through; without scripts the first photo shows.
+const photoPile = () =>
+  `<div class="pile" role="group" aria-label="Photos from Race Cars &amp; Coffee" data-pile>
+<div class="pile-stage">${meetPhotos
+    .map(
+      (p) =>
+        `<figure class="pile-print" style="--w: ${p.width}; --h: ${p.height}"><img src="/images/meet/${p.name}.jpg" alt="${esc(p.alt)}" width="${p.width}" height="${p.height}" loading="lazy" draggable="false"></figure>`,
+    )
+    .join("")}</div>
+<div class="pile-bar"><p class="pile-caption" aria-live="polite"><span data-pile-count>1 / ${meetPhotos.length}</span> <span data-pile-caption>${esc(meetPhotos[0].caption)}</span></p>
+<div class="pile-buttons"><button type="button" data-pile-step="-1" aria-label="Previous photo">${icon("arrow-left", { size: 20 })}</button><button type="button" data-pile-step="1" aria-label="Next photo">${icon("arrow-right", { size: 20 })}</button></div></div>
+<div class="pile-strip">${meetPhotos
+    .map(
+      (p) =>
+        `<button type="button" aria-label="Show photo: ${esc(p.caption)}" data-caption="${esc(p.caption)}"><img src="/images/meet/${p.name}-thumb.jpg" alt="" width="${p.thumbWidth}" height="${p.thumbHeight}" loading="lazy"></button>`,
+    )
+    .join("")}</div></div>`;
 const servicesList = (openFirst) =>
   `<div class="services-list">${services
     .map(
@@ -241,6 +260,7 @@ function fill(template) {
     if (name === "icon") return icon(args[0], Object.fromEntries(args.slice(1).map((a) => a.split("="))));
     if (name === "contact") return contact;
     if (name === "insights") return insightsGrid(posts);
+    if (name === "photo-pile") return photoPile();
     if (name === "services") return servicesList(args[0] === "open-first");
     if (name === "project-count") return String(projects.length);
     if (name === "work") {

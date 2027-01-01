@@ -4996,3 +4996,133 @@ h2 span {
     width: 100%;
   }
 }
+
+/* Pile of event photos on the homepage. Each print keeps its photo's own shape, so nothing is cropped. */
+.pile {
+  flex-direction: column;
+  justify-content: center;
+  gap: 22px;
+  min-width: 0;
+  padding: 48px 7% 40px;
+  display: flex;
+  overflow: hidden;
+}
+.pile-stage {
+  --stage: 500px;
+  height: var(--stage);
+  place-items: center;
+  display: grid;
+  container-type: inline-size;
+}
+.pile-print {
+  --fit: min(92cqw, (var(--stage) - 30px) * var(--w) / var(--h));
+  grid-area: 1 / 1;
+  box-sizing: border-box;
+  width: var(--fit);
+  margin: 0;
+  background: var(--background);
+  border: 10px solid var(--background);
+  box-shadow: 0 10px 28px oklch(0% 0 0 / 0.45);
+}
+.pile-print img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+.pile:not(.is-live) :is(.pile-print:not(:first-child), .pile-buttons, .pile-strip),
+.pile-print.is-hidden {
+  display: none;
+}
+.pile.is-live .pile-print {
+  transform: translate(calc(var(--x) + var(--drag, 0px)), var(--y)) rotate(calc(var(--tilt) + var(--drag, 0px) / 1px * 0.03deg));
+  transition: transform 0.28s ease-out;
+}
+.pile .pile-print.is-top {
+  cursor: grab;
+  touch-action: pan-y;
+  user-select: none;
+}
+.pile .pile-print.is-dragging {
+  cursor: grabbing;
+  transition: none;
+}
+.pile-bar {
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  display: flex;
+}
+.pile-caption {
+  font-family: var(--font-mono);
+  font-size: 13px;
+  line-height: 1.5;
+}
+.pile-caption [data-pile-count] {
+  color: var(--primary);
+  margin-right: 10px;
+  white-space: nowrap;
+}
+.pile-buttons {
+  flex: none;
+  gap: 8px;
+  display: flex;
+}
+.pile-buttons button {
+  border: 1px solid color-mix(in oklab, var(--inverse) 35%, transparent);
+  border-radius: 50%;
+  place-items: center;
+  width: 46px;
+  height: 46px;
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s;
+  display: grid;
+}
+.pile-buttons button:hover {
+  background: var(--primary);
+  color: var(--foreground);
+}
+.pile-strip {
+  position: relative;
+  gap: 8px;
+  padding: 4px;
+  display: flex;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+.pile-strip::-webkit-scrollbar {
+  display: none;
+}
+.pile-strip button {
+  flex: none;
+  opacity: 0.5;
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+.pile-strip button:is(:hover, [aria-current="true"]) {
+  opacity: 1;
+}
+.pile-strip button[aria-current="true"] {
+  outline: 2px solid var(--primary);
+  outline-offset: 1px;
+}
+.pile :is(button):focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 2px;
+  opacity: 1;
+}
+.pile-strip img {
+  width: auto;
+  height: 48px;
+}
+@media (width <= 700px) {
+  .pile {
+    gap: 16px;
+    padding: 34px 6% 10px;
+  }
+  .pile-stage {
+    --stage: 380px;
+  }
+  .pile-print {
+    border-width: 7px;
+  }
+}
