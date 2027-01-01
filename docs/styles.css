@@ -4949,3 +4949,49 @@ h2 span {
     margin-bottom: 24px;
   }
 }
+
+/* Footer links */
+.site-footer {
+  flex-wrap: wrap;
+  padding-block: 40px;
+}
+.site-footer p {
+  font-size: 13px;
+}
+.site-footer > div {
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px 30px;
+  font-size: 13px;
+}
+.site-footer > div a {
+  border-bottom: 1px solid var(--foreground);
+  padding: 8px 0;
+  font-weight: 500;
+  transition: background 0.2s;
+}
+.site-footer > div a:hover {
+  background: var(--primary);
+}
+.site-footer > div span {
+  color: var(--muted-foreground);
+  font-size: 11px;
+}
+@media (width <= 700px) {
+  .footer-brand {
+    font-size: 14px;
+  }
+  .site-footer > div {
+    justify-content: flex-start;
+    gap: 14px 28px;
+  }
+  .site-footer > div a {
+    gap: 8px;
+    padding: 11px 0;
+    font-size: 14px;
+  }
+  .site-footer > div span {
+    order: 1;
+    width: 100%;
+  }
+}
