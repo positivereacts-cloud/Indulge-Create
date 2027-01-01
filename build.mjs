@@ -160,9 +160,14 @@ function projectPage(p) {
     .join("");
   const studio = studios[p.studio];
   const facts = [
-    ["Studio", studio.url ? `<a href="${studio.url}">${esc(p.studio)}</a>` : esc(p.studio)],
+    ["Studio", studio.url ? `<a href="${studio.url}" target="_blank" rel="noopener">${esc(p.studio)}<span class="sr-only"> (opens in a new tab)</span></a>` : esc(p.studio)],
     ["Client", esc(p.client)],
     ["Year", esc(p.year)],
+    [
+      "Website",
+      p.website &&
+        `<a class="website-link" href="${esc(p.website)}" target="_blank" rel="noopener">${esc(new URL(p.website).hostname.replace(/^www\./, ""))} ${arrow(14)}<span class="sr-only"> (opens in a new tab)</span></a>`,
+    ],
     ["Industry", esc(p.industry)],
     ["Services", esc(p.category)],
   ]

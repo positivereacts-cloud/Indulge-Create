@@ -5,6 +5,7 @@
     "category": "Branding / Exhibit Design / Graphics / Print Design",
     "studio": "Maureen Long Design",
     "client": "Clysar",
+    "website": "https://www.clysar.com/",
     "year": "",
     "industry": "Industrial & Manufacturing",
     "paragraphs": [
@@ -55,6 +56,7 @@
     "category": "Interior Design",
     "studio": "Maureen Long Design",
     "client": "JP McGill’s Casino",
+    "website": "https://www.triplecrowncasinos.com/pint-platter/",
     "year": "",
     "industry": "",
     "paragraphs": [
@@ -93,6 +95,7 @@
     "category": "Exhibit Design",
     "studio": "Maureen Long Design",
     "client": "Bear Creek Nature Center",
+    "website": "https://communityresources.elpasoco.com/el-paso-county-nature-centers/bear-creek-nature-center/",
     "year": "2002",
     "industry": "",
     "paragraphs": [
@@ -155,6 +158,7 @@
     "category": "Exhibit Design",
     "studio": "Maureen Long Design",
     "client": "City of Colorado Springs",
+    "website": "https://gardenofgods.com/visitor-and-nature-center",
     "year": "",
     "industry": "Government & Municipal",
     "paragraphs": [
@@ -217,6 +221,7 @@
     "category": "Exhibit Design",
     "studio": "Maureen Long Design",
     "client": "Grand Junction Convention and Visitors Bureau",
+    "website": "https://www.visitgrandjunction.com/",
     "year": "",
     "industry": "Government & Municipal",
     "paragraphs": [
@@ -267,6 +272,7 @@
     "category": "Exhibit Design",
     "studio": "Maureen Long Design",
     "client": "City of Cripple Creek",
+    "website": "https://www.cityofcripplecreek.com/visit-cripple-creek/page/cripple-creek-heritage-and-information-center",
     "year": "2008",
     "industry": "Government & Municipal",
     "paragraphs": [
@@ -522,6 +528,7 @@
     "category": "Branding / Marketing Strategy / Print Design",
     "studio": "Indulge + Create",
     "client": "Obviously Racing Gear",
+    "website": "https://obviouslyracinggear.com/",
     "year": "2026",
     "industry": "Other Agencies",
     "paragraphs": [
@@ -568,6 +575,7 @@
     "category": "",
     "studio": "Kevin Kimmell Design",
     "client": "CleanTec",
+    "website": "https://cleantecsystems.com/",
     "year": "",
     "industry": "Tech",
     "paragraphs": [
@@ -594,6 +602,7 @@
     "category": "Copywriting / Graphics / Marketing Strategy / Print Design / Social Media / Trade Show Booth Design",
     "studio": "Kevin Kimmell Design",
     "client": "PowerTool Safe",
+    "website": "https://powertoolsafe.com/",
     "year": "2021",
     "industry": "Tech",
     "paragraphs": [
@@ -717,6 +726,7 @@
     "category": "Branding / Graphics / Marketing Strategy / Print Design / Social Media / Web Design",
     "studio": "Kevin Kimmell Design",
     "client": "Greg Von Williams",
+    "website": "https://upskillwithsoftskills.com/",
     "year": "2022-2024",
     "industry": "Professional Services",
     "paragraphs": [
@@ -730,35 +740,49 @@
     "gallery": [
       {
         "image": "/images/projects/greg-von-williams-02.jpg",
-        "alt": "Asset 11@4x-100",
+        "alt": "Greg Von Williams microphone logo",
         "width": 826,
         "height": 398,
         "frame": "logo"
       },
       {
         "image": "/images/projects/greg-von-williams-04.png",
-        "alt": "GvW_2021CommDinnerEvent",
+        "alt": "Greg Von Williams speaking at a dinner event",
         "width": 539,
         "height": 529
       },
       {
         "image": "/images/projects/greg-von-williams-05.jpg",
-        "alt": "PJ5A5184",
+        "alt": "Greg Von Williams speaking on a theater stage",
         "width": 5472,
         "height": 3648
       },
       {
         "image": "/images/projects/greg-von-williams-06.jpg",
-        "alt": "GvW_UpskillLogo@2x-100",
+        "alt": "Upskill with Soft Skills logo",
         "width": 401,
         "height": 356,
         "frame": "logo"
       },
       {
         "image": "/images/projects/greg-von-williams-business-card.png",
-        "alt": "GVW_Bizards_final_front",
+        "alt": "Blue business card for Greg Von Williams",
         "width": 1051,
         "height": 601
+      },
+      {
+        "image": "/images/projects/greg-von-williams-business-card-white.png",
+        "alt": "White business card for Greg Von Williams",
+        "width": 252,
+        "height": 144,
+        "frame": "logo"
+      },
+      {
+        "image": "/images/projects/greg-von-williams-signature.png",
+        "alt": "Greg Von Williams signature logo",
+        "width": 400,
+        "height": 68,
+        "frame": "logo"
       }
     ],
     "frame": "logo"
@@ -769,6 +793,7 @@
     "category": "Animation / Branding / Graphics / Social Media / Web Design",
     "studio": "Kevin Kimmell Design",
     "client": "PSP Compass",
+    "website": "https://www.pspcompass.com/",
     "year": "2022",
     "industry": "Other Agencies",
     "paragraphs": [
@@ -782,46 +807,25 @@
     "gallery": [
       {
         "image": "/images/projects/psp-compass-02.jpg",
-        "alt": "PSP_WebGraphics_-02",
+        "alt": "Web illustration of a page with a target and a group of people",
         "width": 6251,
         "height": 6250
       },
       {
         "image": "/images/projects/psp-compass-03.jpg",
-        "alt": "PSP_2022SocialBanners_Twitter - Header Photo - 1500x500",
+        "alt": "PSP Compass Solutions social media banner",
         "width": 6251,
         "height": 2084
       },
       {
         "image": "/images/projects/psp-compass-04.jpg",
-        "alt": "Banner-PSP_Remake",
+        "alt": "PSP Compass Solutions vertical banner",
         "width": 469,
         "height": 855
       },
       {
-        "image": "/images/projects/psp-compass-business-card.png",
-        "alt": "GvW_Bizards_finals_White_front",
-        "width": 252,
-        "height": 144,
-        "frame": "logo"
-      },
-      {
-        "image": "/images/projects/psp-compass-06.png",
-        "alt": "GVW_logo_cursiveName_400px",
-        "width": 400,
-        "height": 68,
-        "frame": "logo"
-      },
-      {
-        "image": "/images/projects/psp-compass-07.png",
-        "alt": "GVW_Miclogo",
-        "width": 208,
-        "height": 101,
-        "frame": "logo"
-      },
-      {
         "image": "/images/projects/psp-compass-08.jpg",
-        "alt": "PSP_ChkoutTips_Tip1",
+        "alt": "PSP Compass social post: start using product tags",
         "width": 1080,
         "height": 1080
       }
