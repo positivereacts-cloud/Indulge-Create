@@ -431,40 +431,88 @@
     "height": 588,
     "gallery": [
       {
-        "image": "/images/projects/race-cars-coffee-02.jpg",
-        "alt": "IMG_2304",
-        "width": 3024,
-        "height": 4032
+        "image": "/images/projects/race-cars-coffee-07.jpg",
+        "alt": "People walking through the Race Cars & Coffee meet",
+        "width": 1600,
+        "height": 1067
+      },
+      {
+        "image": "/images/projects/rcc-latte.jpg",
+        "alt": "A latte held up at sunrise, with people and cars behind it",
+        "width": 1200,
+        "height": 1600
+      },
+      {
+        "image": "/images/projects/rcc-hoods-up.jpg",
+        "alt": "White BMW and two Volkswagens lined up with their hoods open",
+        "width": 1080,
+        "height": 720
+      },
+      {
+        "image": "/images/projects/rcc-e36-jbird-tent.jpg",
+        "alt": "Silver BMW E36 parked beside the Jbird Coffee tent",
+        "width": 1280,
+        "height": 1600
+      },
+      {
+        "image": "/images/projects/rcc-yellow-z3.jpg",
+        "alt": "Two people arriving in a yellow BMW Z3, parked between Porsches",
+        "width": 1600,
+        "height": 1067
+      },
+      {
+        "image": "/images/projects/rcc-lot-from-above.jpg",
+        "alt": "The meet seen from above, with people talking between the cars",
+        "width": 1600,
+        "height": 1200
+      },
+      {
+        "image": "/images/projects/rcc-people-and-volvo.jpg",
+        "alt": "People talking over coffee beside a white Volvo 240",
+        "width": 1200,
+        "height": 1600
+      },
+      {
+        "image": "/images/projects/rcc-lineup.jpg",
+        "alt": "Humvee, Corvette, two Nissans and an Impala lined up under a palm tree",
+        "width": 1600,
+        "height": 1067
+      },
+      {
+        "image": "/images/projects/rcc-pink-180sx.jpg",
+        "alt": "Pink Nissan 180SX driving into the meet",
+        "width": 1600,
+        "height": 1067
       },
       {
         "image": "/images/projects/race-cars-coffee-03.jpeg",
-        "alt": "DJI_20260718_085737_265",
-        "width": 4032,
-        "height": 3024
+        "alt": "Cars lined up beside a palm tree in Daytona Beach",
+        "width": 1600,
+        "height": 1200
+      },
+      {
+        "image": "/images/projects/race-cars-coffee-06.jpg",
+        "alt": "BMW E36 M3 with its racing history board",
+        "width": 1600,
+        "height": 1297
+      },
+      {
+        "image": "/images/projects/race-cars-coffee-02.jpg",
+        "alt": "Close-up of the BMW E36 M3 racing history board",
+        "width": 1200,
+        "height": 1600
       },
       {
         "image": "/images/projects/race-cars-coffee-04.jpg",
-        "alt": "Artboard 2@2x-100",
+        "alt": "Race Cars & Coffee event poster at Jbird Coffee",
         "width": 1227,
         "height": 1591
       },
       {
         "image": "/images/projects/race-cars-coffee-05.jpg",
-        "alt": "First Post V2@3x-100",
+        "alt": "Race Cars & Coffee announcement graphic",
         "width": 1845,
         "height": 2386
-      },
-      {
-        "image": "/images/projects/race-cars-coffee-06.jpg",
-        "alt": "IMG_2328 2",
-        "width": 2504,
-        "height": 2030
-      },
-      {
-        "image": "/images/projects/race-cars-coffee-07.jpg",
-        "alt": "PJ5A5431",
-        "width": 5472,
-        "height": 3648
       }
     ]
   },
