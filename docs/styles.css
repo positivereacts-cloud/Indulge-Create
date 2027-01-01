@@ -5126,3 +5126,24 @@ h2 span {
     border-width: 7px;
   }
 }
+
+/* Service lists on the Events page. */
+.process-grid ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.process-grid li {
+  border-top: 1px solid var(--border);
+  padding: 13px 0;
+  font-size: 15px;
+  line-height: 1.55;
+}
+.event-production {
+  margin-top: 70px;
+}
+@media (width <= 700px) {
+  .event-production {
+    margin-top: 45px;
+  }
+}
