@@ -1179,5 +1179,57 @@
         "frame": "logo"
       }
     ]
+  },
+  {
+    "slug": "american-greens",
+    "title": "American Greens",
+    "category": "Copywriting / Graphics / Social Media / Video Production / Web Design",
+    "studio": "Indulge + Create",
+    "client": "American Greens",
+    "website": "https://www.american-greens.com/",
+    "year": "2026",
+    "industry": "Golf + Entertainment",
+    "paragraphs": [
+      "American Greens does golf entertainment design and build, including synthetic turf putting and chipping courses for venues around the country.",
+      "Indulge + Create is building new pages on the American Greens website to document some of the company’s biggest projects. We provide the copywriting, images, and video for the work, along with social media posts.",
+      "The photos here are from The 500 Club in Statesville, North Carolina, where the chipping course runs through the woods past retired race cars."
+    ],
+    "description": "Website pages, copywriting, images, video, and social media posts documenting some of the biggest courses this golf design and build company has completed.",
+    "image": "/images/projects/american-greens-cover.webp",
+    "alt": "Synthetic turf chipping green in the woods with a retired number 15 race car on the hill behind it",
+    "width": 2162,
+    "height": 1176,
+    "gallery": [
+      {
+        "image": "/images/projects/american-greens-500-club-video.webp",
+        "alt": "Video cover for The 500 Club in Statesville, North Carolina, over a design rendering of the course",
+        "width": 1280,
+        "height": 720
+      },
+      {
+        "image": "/images/projects/american-greens-hole-2.webp",
+        "alt": "Second hole of the chipping course at The 500 Club, with a race car parked in the trees behind it",
+        "width": 1600,
+        "height": 963
+      },
+      {
+        "image": "/images/projects/american-greens-overhead.webp",
+        "alt": "Overhead view of a synthetic turf green beside a retired race car",
+        "width": 1600,
+        "height": 900
+      },
+      {
+        "image": "/images/projects/american-greens-path.webp",
+        "alt": "Gravel path through the woods to a green, past a wrecked red race car",
+        "width": 1600,
+        "height": 900
+      },
+      {
+        "image": "/images/projects/american-greens-clubhouse.webp",
+        "alt": "Putting course beside the clubhouse at The 500 Club, with a red oil can marker",
+        "width": 1600,
+        "height": 1200
+      }
+    ]
   }
 ]
