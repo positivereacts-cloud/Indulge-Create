@@ -79,7 +79,7 @@ const workGrid = (items, { arrows = true } = {}) =>
         `<a href="/project/${p.slug}" class="work-card" data-reveal aria-label="View ${esc(p.title)}">` +
         `<div class="work-image${p.frame ? " logo" : ""}"><img src="${p.image}" alt="${esc(p.alt)}" width="${p.width}" height="${p.height}" loading="lazy">` +
         `<span class="work-number">${String(i + 1).padStart(2, "0")}</span>${arrows ? `<span class="work-open">${arrow(24)}</span>` : ""}</div>` +
-        `<div class="work-caption"><span class="section-kicker">${esc(p.category || p.industry)}</span><span class="section-kicker work-by">BY ${esc(p.studio)}</span><h3>${esc(p.title)}</h3><p>${esc(p.description)}</p></div></a>`,
+        `<div class="work-caption"><span class="section-kicker">${esc(p.category || p.industry)}</span><span class="section-kicker work-by">BY ${esc(p.studio)}${p.year ? ` / ${esc(p.year)}` : ""}</span><h3>${esc(p.title)}</h3><p>${esc(p.description)}</p></div></a>`,
     )
     .join("")}</div>`;
 
@@ -179,7 +179,7 @@ function projectPage(p) {
     : `<p class="studio-note">This is a ${esc(p.studio)} project, from the studio of Indulge + Create co-founder ${esc(studio.founder)}. It was not an Indulge + Create project. We share it as an example of the work we can do.</p>`;
   const mail = `mailto:${EMAIL}?subject=${encodeURIComponent(`Let’s create: ${p.title}`)}`;
   return `<main id="top"><section class="page-hero project-hero"><a href="/projects" class="text-link">${icon("arrow-left", { size: 16 })} All projects</a>
-<h1>${esc(p.title)}</h1><div class="project-meta"><span class="work-studio${studio.own ? " own" : ""}">PROJECT BY ${esc(p.studio)}</span><span class="section-kicker">${esc(p.category)}</span></div></section>
+<h1>${esc(p.title)}</h1><div class="project-meta"><span class="work-studio${studio.own ? " own" : ""}">PROJECT BY ${esc(p.studio)}</span><span class="section-kicker">${[p.year, p.category].filter(Boolean).map(esc).join(" / ")}</span></div></section>
 <div class="project-cover${p.frame ? " logo" : ""}"><img src="${p.image}" alt="${esc(p.alt)}" width="${p.width}" height="${p.height}" fetchpriority="high"></div>
 <section class="section-pad project-about"><div><span class="section-kicker">THE PROJECT</span><h2>ABOUT.</h2></div>
 <div class="project-story">${note}<dl class="project-facts">${facts}</dl>${p.paragraphs.map((t) => `<p>${esc(t)}</p>`).join("")}<a class="text-link" href="${esc(mail)}">Start a conversation ${arrow(18)}</a></div></section>

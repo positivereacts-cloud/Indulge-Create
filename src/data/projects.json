@@ -159,7 +159,7 @@
     "studio": "Maureen Long Design",
     "client": "City of Colorado Springs",
     "website": "https://gardenofgods.com/visitor-and-nature-center",
-    "year": "",
+    "year": "1995",
     "industry": "Government & Municipal",
     "paragraphs": [
       "Garden of the Gods Park in Colorado Springs pairs dramatic red rock formations with a visitor center built to match.",
@@ -575,7 +575,7 @@
     "category": "",
     "studio": "Kevin Kimmell Design",
     "client": "CleanTec",
-    "year": "",
+    "year": "2019-2022",
     "industry": "Tech",
     "paragraphs": [
       "CleanTec is a sustainability-focused systems engineering and manufacturing company researching large-scale problems and building the technology to solve them. Kevin spent roughly two years on-site at the company’s research and development facility, contributing to precision agriculture and solar fuel systems work. Alongside his technical involvement, he refreshed the brand identity and sub-brand graphics, and designed the company website and marketing materials."
@@ -895,7 +895,7 @@
     "category": "",
     "studio": "Kevin Kimmell Design",
     "client": "CO Moonrocks",
-    "year": "",
+    "year": "2018",
     "industry": "Cannabis",
     "paragraphs": [
       "Colorado Moonrocks built a line of highly potent cannabis products around the street term “moonrocks.” Kevin provided creative direction, on-site photography, product renderings, web design and development, and copywriting for the site and product descriptions, working with the owners from the brand’s inception. The company later ran into production issues and the brand is no longer active."
@@ -1096,6 +1096,86 @@
         "alt": "LidoVera_Logo",
         "width": 1000,
         "height": 480,
+        "frame": "logo"
+      }
+    ]
+  },
+  {
+    "slug": "automobile-inspectors-guide",
+    "title": "Automobile Inspector’s Guide",
+    "category": "App Design / Copywriting / Marketing Strategy / Social Media / Web Design",
+    "studio": "Indulge + Create",
+    "client": "Gordon Talbot Press",
+    "website": "https://www.gordontalbotpress.com/",
+    "year": "2026-Present",
+    "industry": "Motorsports + Car Culture",
+    "paragraphs": [
+      "The Automobile Inspector’s Guide is a handbook by Paul D. Helphenstine that teaches buyers and inspectors how to look over a collectible car before money changes hands. It’s published by Gordon Talbot Press.",
+      "Indulge + Create handles the marketing for the book: the website, blog posts, and social media content. We’re also building an app that turns the handbook’s process into a guided inspection on your phone, with photos and a finished report.",
+      "Educational car inspection events are coming soon."
+    ],
+    "description": "Marketing for a collector car inspection handbook, including the website, blog, social media content, and an app that guides the inspection.",
+    "image": "/images/projects/automobile-inspectors-guide-cover.webp",
+    "alt": "The Automobile Inspector’s Guide book beside its inspection app on a phone",
+    "width": 2162,
+    "height": 1176,
+    "gallery": [
+      {
+        "image": "/images/projects/automobile-inspectors-guide-book.webp",
+        "alt": "Front cover of the Automobile Inspector’s Guide handbook",
+        "width": 1300,
+        "height": 1300
+      },
+      {
+        "image": "/images/projects/automobile-inspectors-guide-app.webp",
+        "alt": "Inspection app home screen with the headline Inspect the car before you buy it",
+        "width": 780,
+        "height": 1206
+      },
+      {
+        "image": "/images/projects/automobile-inspectors-guide-checklist.webp",
+        "alt": "Printable automobile inspection checklist",
+        "width": 1224,
+        "height": 975
+      },
+      {
+        "image": "/images/projects/automobile-inspectors-guide-blog.webp",
+        "alt": "Blog graphic reading A closer look at paint and panels",
+        "width": 1200,
+        "height": 630
+      }
+    ]
+  },
+  {
+    "slug": "goat-property-care",
+    "title": "G.O.A.T. Property Care",
+    "category": "Creative Direction / SEO",
+    "studio": "Indulge + Create",
+    "client": "G.O.A.T. Property Care",
+    "website": "https://thegoatpropertycare.com/",
+    "year": "2026",
+    "industry": "Home + Property Services",
+    "paragraphs": [
+      "G.O.A.T. Property Care is a family-owned company serving Volusia and Flagler Counties, Florida, with lawn care, junk removal, landscaping, and tree trimming.",
+      "Indulge + Create led the creative direction and the initial SEO strategy, then handed the project off to a team that manages it day to day."
+    ],
+    "description": "Creative direction and initial SEO strategy for a family-owned property care company in Volusia and Flagler Counties.",
+    "image": "/images/projects/goat-property-care-cover.webp",
+    "alt": "G.O.A.T. Property Care website homepage with the headline Tough jobs. Clean finish.",
+    "width": 2160,
+    "height": 1176,
+    "gallery": [
+      {
+        "image": "/images/projects/goat-property-care-mobile.webp",
+        "alt": "G.O.A.T. Property Care website on a phone",
+        "width": 780,
+        "height": 1440
+      },
+      {
+        "image": "/images/projects/goat-property-care-logo.webp",
+        "alt": "G.O.A.T. Property Care logo",
+        "width": 256,
+        "height": 252,
         "frame": "logo"
       }
     ]
