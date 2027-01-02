@@ -4758,6 +4758,10 @@ h2 span {
 .project-facts a {
   border-bottom: 1px solid var(--foreground);
 }
+.project-facts a svg {
+  display: inline;
+  vertical-align: -1px;
+}
 
 /* About section on the agency page */
 .about-section {

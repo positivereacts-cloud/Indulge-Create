@@ -24,7 +24,7 @@ GitHub Pages serves the `docs/` folder on `main` as is. After any change, run `n
 | Styles | `src/styles.css`, pop-ups in `src/dialogs.css` |
 | Scroll effects, mobile menu, gallery | `src/app.js` |
 
-To add a project, put its images in `docs/images/projects/` and add an entry to `src/data/projects.json`. Cover images look best at 1081 x 588. For a bare logo, add `"frame": "logo"` so it gets white space around it. Set `studio` to the studio that did the work; it is shown on the card and project page. Its page, the archive grid and the project count update on the next build. Before adding phone photos, remove their location data, because this repository is public.
+To add a project, put its images in `docs/images/projects/` and add an entry to `src/data/projects.json`. Cover images look best at 1081 x 588. For a bare logo, add `"frame": "logo"` so it gets white space around it. Set `studio` to the studio that did the work; it is shown on the card and project page. Add `website` to link the client's live site; it opens in a new tab. Its page, the archive grid and the project count update on the next build. Before adding phone photos, remove their location data, because this repository is public.
 
 ## Preview on your computer
 

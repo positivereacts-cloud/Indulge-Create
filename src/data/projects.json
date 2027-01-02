@@ -5,6 +5,7 @@
     "category": "Branding / Exhibit Design / Graphics / Print Design",
     "studio": "Maureen Long Design",
     "client": "Clysar",
+    "website": "https://www.clysar.com/",
     "year": "",
     "industry": "Industrial & Manufacturing",
     "paragraphs": [
@@ -55,6 +56,7 @@
     "category": "Interior Design",
     "studio": "Maureen Long Design",
     "client": "JP McGill’s Casino",
+    "website": "https://www.triplecrowncasinos.com/pint-platter/",
     "year": "",
     "industry": "",
     "paragraphs": [
@@ -93,6 +95,7 @@
     "category": "Exhibit Design",
     "studio": "Maureen Long Design",
     "client": "Bear Creek Nature Center",
+    "website": "https://communityresources.elpasoco.com/el-paso-county-nature-centers/bear-creek-nature-center/",
     "year": "2002",
     "industry": "",
     "paragraphs": [
@@ -155,7 +158,8 @@
     "category": "Exhibit Design",
     "studio": "Maureen Long Design",
     "client": "City of Colorado Springs",
-    "year": "",
+    "website": "https://gardenofgods.com/visitor-and-nature-center",
+    "year": "1995",
     "industry": "Government & Municipal",
     "paragraphs": [
       "Garden of the Gods Park in Colorado Springs pairs dramatic red rock formations with a visitor center built to match.",
@@ -217,6 +221,7 @@
     "category": "Exhibit Design",
     "studio": "Maureen Long Design",
     "client": "Grand Junction Convention and Visitors Bureau",
+    "website": "https://www.visitgrandjunction.com/",
     "year": "",
     "industry": "Government & Municipal",
     "paragraphs": [
@@ -267,6 +272,7 @@
     "category": "Exhibit Design",
     "studio": "Maureen Long Design",
     "client": "City of Cripple Creek",
+    "website": "https://www.cityofcripplecreek.com/visit-cripple-creek/page/cripple-creek-heritage-and-information-center",
     "year": "2008",
     "industry": "Government & Municipal",
     "paragraphs": [
@@ -522,6 +528,7 @@
     "category": "Branding / Marketing Strategy / Print Design",
     "studio": "Indulge + Create",
     "client": "Obviously Racing Gear",
+    "website": "https://obviouslyracinggear.com/",
     "year": "2026",
     "industry": "Other Agencies",
     "paragraphs": [
@@ -568,7 +575,7 @@
     "category": "",
     "studio": "Kevin Kimmell Design",
     "client": "CleanTec",
-    "year": "",
+    "year": "2019-2022",
     "industry": "Tech",
     "paragraphs": [
       "CleanTec is a sustainability-focused systems engineering and manufacturing company researching large-scale problems and building the technology to solve them. Kevin spent roughly two years on-site at the company’s research and development facility, contributing to precision agriculture and solar fuel systems work. Alongside his technical involvement, he refreshed the brand identity and sub-brand graphics, and designed the company website and marketing materials."
@@ -594,6 +601,7 @@
     "category": "Copywriting / Graphics / Marketing Strategy / Print Design / Social Media / Trade Show Booth Design",
     "studio": "Kevin Kimmell Design",
     "client": "PowerTool Safe",
+    "website": "https://powertoolsafe.com/",
     "year": "2021",
     "industry": "Tech",
     "paragraphs": [
@@ -717,6 +725,7 @@
     "category": "Branding / Graphics / Marketing Strategy / Print Design / Social Media / Web Design",
     "studio": "Kevin Kimmell Design",
     "client": "Greg Von Williams",
+    "website": "https://upskillwithsoftskills.com/",
     "year": "2022-2024",
     "industry": "Professional Services",
     "paragraphs": [
@@ -730,35 +739,49 @@
     "gallery": [
       {
         "image": "/images/projects/greg-von-williams-02.jpg",
-        "alt": "Asset 11@4x-100",
+        "alt": "Greg Von Williams microphone logo",
         "width": 826,
         "height": 398,
         "frame": "logo"
       },
       {
         "image": "/images/projects/greg-von-williams-04.png",
-        "alt": "GvW_2021CommDinnerEvent",
+        "alt": "Greg Von Williams speaking at a dinner event",
         "width": 539,
         "height": 529
       },
       {
         "image": "/images/projects/greg-von-williams-05.jpg",
-        "alt": "PJ5A5184",
+        "alt": "Greg Von Williams speaking on a theater stage",
         "width": 5472,
         "height": 3648
       },
       {
         "image": "/images/projects/greg-von-williams-06.jpg",
-        "alt": "GvW_UpskillLogo@2x-100",
+        "alt": "Upskill with Soft Skills logo",
         "width": 401,
         "height": 356,
         "frame": "logo"
       },
       {
         "image": "/images/projects/greg-von-williams-business-card.png",
-        "alt": "GVW_Bizards_final_front",
+        "alt": "Blue business card for Greg Von Williams",
         "width": 1051,
         "height": 601
+      },
+      {
+        "image": "/images/projects/greg-von-williams-business-card-white.png",
+        "alt": "White business card for Greg Von Williams",
+        "width": 252,
+        "height": 144,
+        "frame": "logo"
+      },
+      {
+        "image": "/images/projects/greg-von-williams-signature.png",
+        "alt": "Greg Von Williams signature logo",
+        "width": 400,
+        "height": 68,
+        "frame": "logo"
       }
     ],
     "frame": "logo"
@@ -769,6 +792,7 @@
     "category": "Animation / Branding / Graphics / Social Media / Web Design",
     "studio": "Kevin Kimmell Design",
     "client": "PSP Compass",
+    "website": "https://www.pspcompass.com/",
     "year": "2022",
     "industry": "Other Agencies",
     "paragraphs": [
@@ -782,46 +806,25 @@
     "gallery": [
       {
         "image": "/images/projects/psp-compass-02.jpg",
-        "alt": "PSP_WebGraphics_-02",
+        "alt": "Web illustration of a page with a target and a group of people",
         "width": 6251,
         "height": 6250
       },
       {
         "image": "/images/projects/psp-compass-03.jpg",
-        "alt": "PSP_2022SocialBanners_Twitter - Header Photo - 1500x500",
+        "alt": "PSP Compass Solutions social media banner",
         "width": 6251,
         "height": 2084
       },
       {
         "image": "/images/projects/psp-compass-04.jpg",
-        "alt": "Banner-PSP_Remake",
+        "alt": "PSP Compass Solutions vertical banner",
         "width": 469,
         "height": 855
       },
       {
-        "image": "/images/projects/psp-compass-business-card.png",
-        "alt": "GvW_Bizards_finals_White_front",
-        "width": 252,
-        "height": 144,
-        "frame": "logo"
-      },
-      {
-        "image": "/images/projects/psp-compass-06.png",
-        "alt": "GVW_logo_cursiveName_400px",
-        "width": 400,
-        "height": 68,
-        "frame": "logo"
-      },
-      {
-        "image": "/images/projects/psp-compass-07.png",
-        "alt": "GVW_Miclogo",
-        "width": 208,
-        "height": 101,
-        "frame": "logo"
-      },
-      {
         "image": "/images/projects/psp-compass-08.jpg",
-        "alt": "PSP_ChkoutTips_Tip1",
+        "alt": "PSP Compass social post: start using product tags",
         "width": 1080,
         "height": 1080
       }
@@ -892,7 +895,7 @@
     "category": "",
     "studio": "Kevin Kimmell Design",
     "client": "CO Moonrocks",
-    "year": "",
+    "year": "2018",
     "industry": "Cannabis",
     "paragraphs": [
       "Colorado Moonrocks built a line of highly potent cannabis products around the street term “moonrocks.” Kevin provided creative direction, on-site photography, product renderings, web design and development, and copywriting for the site and product descriptions, working with the owners from the brand’s inception. The company later ran into production issues and the brand is no longer active."
@@ -1094,6 +1097,138 @@
         "width": 1000,
         "height": 480,
         "frame": "logo"
+      }
+    ]
+  },
+  {
+    "slug": "automobile-inspectors-guide",
+    "title": "Automobile Inspector’s Guide",
+    "category": "App Design / Copywriting / Marketing Strategy / Social Media / Web Design",
+    "studio": "Indulge + Create",
+    "client": "Gordon Talbot Press",
+    "website": "https://www.gordontalbotpress.com/",
+    "year": "2026-Present",
+    "industry": "Motorsports + Car Culture",
+    "paragraphs": [
+      "The Automobile Inspector’s Guide is a handbook by Paul D. Helphenstine that teaches buyers and inspectors how to look over a collectible car before money changes hands. It’s published by Gordon Talbot Press.",
+      "Indulge + Create handles the marketing for the book: the website, blog posts, and social media content. We’re also building an app that turns the handbook’s process into a guided inspection on your phone, with photos and a finished report.",
+      "Educational car inspection events are coming soon."
+    ],
+    "description": "Marketing for a collector car inspection handbook, including the website, blog, social media content, and an app that guides the inspection.",
+    "image": "/images/projects/automobile-inspectors-guide-cover.webp",
+    "alt": "The Automobile Inspector’s Guide book beside its inspection app on a phone",
+    "width": 2162,
+    "height": 1176,
+    "gallery": [
+      {
+        "image": "/images/projects/automobile-inspectors-guide-book.webp",
+        "alt": "Front cover of the Automobile Inspector’s Guide handbook",
+        "width": 1300,
+        "height": 1300
+      },
+      {
+        "image": "/images/projects/automobile-inspectors-guide-app.webp",
+        "alt": "Inspection app home screen with the headline Inspect the car before you buy it",
+        "width": 780,
+        "height": 1206
+      },
+      {
+        "image": "/images/projects/automobile-inspectors-guide-checklist.webp",
+        "alt": "Printable automobile inspection checklist",
+        "width": 1224,
+        "height": 975
+      },
+      {
+        "image": "/images/projects/automobile-inspectors-guide-blog.webp",
+        "alt": "Blog graphic reading A closer look at paint and panels",
+        "width": 1200,
+        "height": 630
+      }
+    ]
+  },
+  {
+    "slug": "goat-property-care",
+    "title": "G.O.A.T. Property Care",
+    "category": "Creative Direction / SEO",
+    "studio": "Indulge + Create",
+    "client": "G.O.A.T. Property Care",
+    "website": "https://thegoatpropertycare.com/",
+    "year": "2026",
+    "industry": "Home + Property Services",
+    "paragraphs": [
+      "G.O.A.T. Property Care is a family-owned company serving Volusia and Flagler Counties, Florida, with lawn care, junk removal, landscaping, and tree trimming.",
+      "Indulge + Create led the creative direction and the initial SEO strategy, then handed the project off to a team that manages it day to day."
+    ],
+    "description": "Creative direction and initial SEO strategy for a family-owned property care company in Volusia and Flagler Counties.",
+    "image": "/images/projects/goat-property-care-cover.webp",
+    "alt": "G.O.A.T. Property Care website homepage with the headline Tough jobs. Clean finish.",
+    "width": 2160,
+    "height": 1176,
+    "gallery": [
+      {
+        "image": "/images/projects/goat-property-care-mobile.webp",
+        "alt": "G.O.A.T. Property Care website on a phone",
+        "width": 780,
+        "height": 1440
+      },
+      {
+        "image": "/images/projects/goat-property-care-logo.webp",
+        "alt": "G.O.A.T. Property Care logo",
+        "width": 256,
+        "height": 252,
+        "frame": "logo"
+      }
+    ]
+  },
+  {
+    "slug": "american-greens",
+    "title": "American Greens",
+    "category": "Copywriting / Graphics / Social Media / Video Production / Web Design",
+    "studio": "Indulge + Create",
+    "client": "American Greens",
+    "website": "https://www.american-greens.com/",
+    "year": "2026",
+    "industry": "Golf + Entertainment",
+    "paragraphs": [
+      "American Greens does golf entertainment design and build, including synthetic turf putting and chipping courses for venues around the country.",
+      "Indulge + Create is building new pages on the American Greens website to document some of the company’s biggest projects. We provide the copywriting, images, and video for the work, along with social media posts.",
+      "The photos here are from The 500 Club in Statesville, North Carolina, where the chipping course runs through the woods past retired race cars."
+    ],
+    "description": "Website pages, copywriting, images, video, and social media posts documenting some of the biggest courses this golf design and build company has completed.",
+    "image": "/images/projects/american-greens-cover.webp",
+    "alt": "Synthetic turf chipping green in the woods with a retired number 15 race car on the hill behind it",
+    "width": 2162,
+    "height": 1176,
+    "gallery": [
+      {
+        "image": "/images/projects/american-greens-500-club-video.webp",
+        "alt": "Video cover for The 500 Club in Statesville, North Carolina, over a design rendering of the course",
+        "width": 1280,
+        "height": 720
+      },
+      {
+        "image": "/images/projects/american-greens-hole-2.webp",
+        "alt": "Second hole of the chipping course at The 500 Club, with a race car parked in the trees behind it",
+        "width": 1600,
+        "height": 963
+      },
+      {
+        "image": "/images/projects/american-greens-overhead.webp",
+        "alt": "Overhead view of a synthetic turf green beside a retired race car",
+        "width": 1600,
+        "height": 900
+      },
+      {
+        "image": "/images/projects/american-greens-path.webp",
+        "alt": "Gravel path through the woods to a green, past a wrecked red race car",
+        "width": 1600,
+        "height": 900
+      },
+      {
+        "image": "/images/projects/american-greens-clubhouse.webp",
+        "alt": "Putting course beside the clubhouse at The 500 Club, with a red oil can marker",
+        "width": 1600,
+        "height": 1200
       }
     ]
   }
